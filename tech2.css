@@ -1,0 +1,20 @@
+/* Itqan: 13 more exercise types (tech2.js), 27 Dec 2026 */
+.tq-lab{font-size:18px;font-weight:800;margin-top:4px;min-height:24px}
+.tq-tile.sel{border-color:var(--pur);background:#f3e8ff;box-shadow:0 0 0 3px #e9d5ff}
+.tq-clue{font-size:19px;background:#fefce8;border:1.5px solid #fde047;border-radius:14px;padding:8px 12px;text-align:left;direction:ltr}
+.tq-catch{font-size:24px!important;min-height:64px;margin:10px 0}
+.tq-catch.ok{background:var(--ok)!important}.tq-catch.bad{background:var(--bad)!important}
+.tq-kw{display:inline-block;padding:0 3px;border-radius:8px;transition:background .15s,color .15s}
+.tq-kw.on{background:#fde047;color:#111827;transform:scale(1.08)}
+.tq-kw.past{color:var(--pur)}
+.tq-pal{gap:12px}
+.tq-sw{width:54px;height:54px;border-radius:50%;border:3px solid #1e293b;box-shadow:0 3px 0 #1e293b}
+.tq-sw:active{transform:translateY(2px);box-shadow:0 1px 0 #1e293b}
+.tq-board{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;direction:ltr;margin:10px 0}
+.tq-sq{width:36px;height:36px;border-radius:10px;background:#fff;border:2px solid var(--line);font-weight:800;line-height:32px;text-align:center}
+.tq-sq.past{background:var(--okbg);border-color:var(--ok)}
+.tq-sq.me{background:#fef3c7;border-color:var(--gold);font-size:22px}
+.tq-die{font-size:58px;line-height:1;animation:tqroll .5s}
+@keyframes tqroll{0%{transform:rotate(-200deg) scale(.4)}100%{transform:rotate(0) scale(1)}}
+.shake{animation:tqshake .35s}
+@keyframes tqshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}

@@ -1,0 +1,21 @@
+/* Itqan: Stage 2 exercise types (tech3.js), 27 Dec 2026 */
+.tq-hl{color:var(--key);background:#fef3c7;padding:0 4px;border-radius:6px}
+.tq-prof{border:2px solid var(--pur2);border-radius:18px;background:#faf5ff;padding:10px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.tq-ex{font-size:17px;direction:ltr;text-align:left;color:#374151;margin:6px 0}
+.tq-sep{text-align:center;font-size:18px}
+.tq-put{display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:center;direction:ltr;font-size:20px;margin:10px 0}
+.tq-gapbtn{min-width:26px;height:34px;border-radius:10px;border:1.5px dashed var(--pur2);background:#fff;color:var(--pur);font-weight:800}
+.tq-gapbtn.ok,.tq-wbtn.ok{border-style:solid;border-color:var(--ok);background:var(--okbg);color:#14532d}
+.tq-gapbtn.bad,.tq-wbtn.bad{border-style:solid;border-color:var(--bad);background:var(--badbg)}
+.tq-wbtn{padding:4px 8px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font:600 19px Kalam,sans-serif}
+.tq-wbtn.hint{box-shadow:0 0 0 3px #fde047}
+.tq-ch.dim{opacity:.45}
+.tq-claim{background:#eff6ff;border:1.5px solid #93c5fd;border-radius:14px;padding:8px}
+.tq-kw.tap{cursor:pointer;border-bottom:1px dotted #cbd5e1}
+.tq-kw.found{background:var(--okbg);color:#14532d;font-weight:800}
+.tq-kw.nope{background:var(--badbg);text-decoration:line-through}
+.tq-cando{border:1.5px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;background:#fff}
+.tq-mute{text-decoration:line-through;opacity:.6}
+.tq-cross{display:grid;gap:3px;justify-content:center;direction:ltr;margin:10px auto}
+.tq-cc{width:34px;height:34px;border-radius:6px;background:transparent}
+.tq-cc.on{background:#fff;border:2px solid var(--pur);font:800 20px/30px Kalam,sans-serif;text-align:center;color:var(--ink)}
